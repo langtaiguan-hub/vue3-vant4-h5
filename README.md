@@ -356,4 +356,4 @@ Font Awesome Solid 图标由 [Dave Gandy](https://github.com/FortAwesome/Font-Aw
 
 ## License
 
-[MIT license](https://github.com/yulimchen/vue3-h5-template/blob/master/LICENSE).
+[MIT license](https://github.com/yulimchen/vue3-h5-template/blob/master/LICENSE).# vue3-vant4-h5
